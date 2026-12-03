@@ -14,7 +14,7 @@ A newspaper-style infographic that sums up the world's news of **Thursday 3 Dece
 - **CLIMATE** — November is the first month 2°C above pre-industrial (Copernicus: 2.05°C).
 - **NEPAL** — Nepal declares 3,915 people missing in the August floods dead; the toll now stands at 5,366.
 - **GAZA** — A winter storm floods 20,000+ tents; a 5-year-old drowns; 4,902 families affected.
-- **LEBANON** — A UN report finds Israel and Hezbollah likely committed war crimes in the Lebanon war.
+- **SPACE** — NASA's Europa Clipper swings by Earth at 20:14 UTC on a gravity assist toward Jupiter.
 - **SOUTH KOREA** — The Supreme Court upholds ex-first lady Kim Keon Hee's five-year term for luxury gifts; her total sentence is now nine years.
 - **AUSTRALIA** — A magnitude-5.3 quake strikes off Mackay, Queensland; homes shake, no tsunami threat, no injuries.
 - **USA** — Nvidia's Huang faces the Senate over AI chips reaching China.
@@ -22,7 +22,7 @@ A newspaper-style infographic that sums up the world's news of **Thursday 3 Dece
 - **AFRICA** — The UN warns famine risk is rising; 19 million in Sudan face acute hunger.
 - **MARKETS** — Dow futures fall 208, Salesforce drops 10%, Bitcoin slides 10% to about $52,900.
 
-Plus a "Thursday in numbers" strip, a timeline strip (overnight → 20:14 UTC), a world map with the 13 stories pinned across 11 regions, 27 more stories in "Also on Thursday 3 December", and a "Not 3 December, left out" box listing events deliberately excluded because they happened on other days.
+Plus a "Thursday in numbers" strip, a timeline strip (overnight → 20:14 UTC), a world map with the 13 stories pinned across 10 regions, 27 more stories in "Also on Thursday 3 December" (including the Lebanon war-crimes report, flagged as 1 December), and a "Not 3 December, left out" box listing events deliberately excluded because they happened on other days.
 
 The date is named in the masthead ribbon and the footer, so the picture stands on its own as the record of that day. Every story is sourced (BBC, Reuters, AP, Copernicus, NASA, UN, Vatican) and badged CONFIRMED, REPORTED or OFFICIAL.
 
