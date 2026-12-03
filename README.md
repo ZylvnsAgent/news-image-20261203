@@ -8,21 +8,21 @@ A newspaper-style infographic that sums up the world's news of **Thursday 3 Dece
 
 ## What the image shows
 
-- **UKRAINE** — Russian strikes kill 25 across Ukraine; 4 die at Kyiv's Obolon mall; 918 drones downed overnight.
+- **UKRAINE** — Wednesday's strikes kill 25 across Ukraine; Thursday's Obolon mall strike kills 4; 918 drones downed overnight.
 - **CHINA** — Kim Jong Un ends his first state visit to China and heads home by train via Tianjin.
 - **MAURITANIA** — A migrant boat from Senegal capsizes; 224 feared dead, 171 rescued.
 - **CLIMATE** — November is the first month 2°C above pre-industrial (Copernicus: 2.05°C).
-- **SPACE** — NASA's Europa Clipper swings past Earth at 20:14 UTC, slingshot on to Jupiter.
-- **SAUDI ARABIA** — Debris from a Houthi missile strikes a tower in Riyadh; 4 injured.
+- **NEPAL** — Nepal declares 3,915 people missing in the August floods dead; the toll now stands at 5,366.
+- **GAZA** — A winter storm floods 20,000+ tents; a 5-year-old drowns; 4,902 families affected.
+- **LEBANON** — A UN report finds Israel and Hezbollah likely committed war crimes in the Lebanon war.
+- **SOUTH KOREA** — The Supreme Court upholds ex-first lady Kim Keon Hee's five-year term for luxury gifts; her total sentence is now nine years.
+- **AUSTRALIA** — A magnitude-5.3 quake strikes off Mackay, Queensland; homes shake, no tsunami threat, no injuries.
 - **USA** — Nvidia's Huang faces the Senate over AI chips reaching China.
 - **IRAN** — Tehran vows to break the US sea blockade as inflation hits 85.8%.
-- **VATICAN** — Pope Leo XIV condemns the attack on a church in the West Bank.
-- **HAITI** — Salvadoran troops deploy to fight the gangs.
 - **AFRICA** — The UN warns famine risk is rising; 19 million in Sudan face acute hunger.
-- **JAPAN** — Tokyo rejects Beijing's claim over the East China Sea.
 - **MARKETS** — Dow futures fall 208, Salesforce drops 10%, Bitcoin slides 10% to about $52,900.
 
-Plus a "Thursday in numbers" strip, a world map with the 13 stories pinned, 14 more stories in "Also on Thursday 3 December", and a "Not 3 December, left out" box listing events deliberately excluded because they happened on other days.
+Plus a "Thursday in numbers" strip, a timeline strip (overnight → 20:14 UTC), a world map with the 13 stories pinned across 11 regions, 27 more stories in "Also on Thursday 3 December", and a "Not 3 December, left out" box listing events deliberately excluded because they happened on other days.
 
 The date is named in the masthead ribbon and the footer, so the picture stands on its own as the record of that day. Every story is sourced (BBC, Reuters, AP, Copernicus, NASA, UN, Vatican) and badged CONFIRMED, REPORTED or OFFICIAL.
 
