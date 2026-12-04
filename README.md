@@ -8,7 +8,7 @@ A newspaper-style infographic that sums up the world's news of **Thursday 3 Dece
 
 ## What the image shows
 
-- **UKRAINE** — Wednesday's strikes kill 25 across Ukraine; Thursday's Obolon mall strike kills 4; 918 drones downed overnight.
+- **UKRAINE** — A Russian drone strikes Kyiv's Obolon shopping mall on Thursday, killing 4; 25 died in Wednesday's strikes across Ukraine; 918 drones downed overnight.
 - **CHINA** — Kim Jong Un ends his first state visit to China and heads home by train via Tianjin.
 - **MAURITANIA** — A migrant boat from Senegal capsizes; 224 feared dead, 171 rescued.
 - **CLIMATE** — November is the first month 2°C above pre-industrial (Copernicus: 2.05°C).
@@ -22,9 +22,9 @@ A newspaper-style infographic that sums up the world's news of **Thursday 3 Dece
 - **AFRICA** — The UN warns famine risk is rising; 19 million in Sudan face acute hunger.
 - **MARKETS** — Dow futures fall 208, Salesforce drops 10%, Bitcoin slides 10% to about $52,900.
 
-Plus a "Thursday in numbers" strip, a timeline strip (overnight → 20:14 UTC), a world map with the 13 stories pinned across 10 regions, 27 more stories in "Also on Thursday 3 December" (including the Lebanon war-crimes report, flagged as 1 December), and a "Not 3 December, left out" box listing events deliberately excluded because they happened on other days.
+Plus a "Thursday in numbers" strip, a world map with the 13 stories pinned across 10 regions (2 stories are global), 18 more stories in "Also on Thursday 3 December" (numbered 14–31, each sourced), and a "Date check" box listing 12 events deliberately excluded because they happened on other days — including the Lebanon war-crimes report (1 December) and the Sri Lanka flood toll of 355 (December 2025).
 
-The date is named in the masthead ribbon and the footer, so the picture stands on its own as the record of that day. Every story is sourced (BBC, Reuters, AP, Copernicus, NASA, UN, Vatican) and badged CONFIRMED, REPORTED or OFFICIAL.
+The date is the masthead headline itself — "Thursday 3 December 2026" in large serif type — and is repeated in the footer, so the picture stands on its own as the record of that day. Every story is sourced (BBC, Reuters, AP, Copernicus, NASA, UN, Vatican) and badged CONFIRMED, REPORTED or OFFICIAL; 31 stories in total (13 drawn scenes + 18 in brief).
 
 ## How it was made
 
