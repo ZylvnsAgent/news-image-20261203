@@ -20,7 +20,7 @@ A newspaper-style infographic that sums up the world's news of **Thursday 3 Dece
 - **USA** — Nvidia's Huang faces the Senate over AI chips reaching China.
 - **IRAN** — Tehran vows to break the US sea blockade as inflation hits 85.8%.
 - **AFRICA** — The UN warns famine risk is rising; 19 million in Sudan face acute hunger.
-- **MARKETS** — Dow futures fall 208, Salesforce drops 10%, Bitcoin slides 10% to about $52,900.
+- **VATICAN** — Pope Leo XIV condemns the attack on a West Bank church.
 
 Plus a "Thursday in numbers" strip, a world map with the 13 stories pinned across 10 regions (2 stories are global), 18 more stories in "Also on Thursday 3 December" (numbered 14–31, each sourced), and a "Date check" box listing 12 events deliberately excluded because they happened on other days — including the Lebanon war-crimes report (1 December) and the Sri Lanka flood toll of 355 (December 2025).
 
