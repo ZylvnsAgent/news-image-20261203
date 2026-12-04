@@ -23,10 +23,12 @@ A newspaper-style infographic that sums up the world's news of **Thursday 3 Dece
 - **VATICAN** — Pope Leo XIV condemns the attack on a West Bank church.
 - **MARKETS** — Wall Street closes mixed; Nasdaq +0.3%, Dow −0.2%.
 - **SALESFORCE** — Shares fall ~5% despite a Q3 earnings beat, on soft guidance.
+- **BITCOIN** — Slides ~14% on Thursday as the NSA's encryption warning spooks crypto; lowest since early 2024.
+- **JOHN WAYNE** — Crews strip Wayne's name from Orange County Airport on Thursday, two days after the board voted 3–2 to restore its old name.
 
-Plus a "Thursday in numbers" strip, a world map with the 13 stories pinned across 10 regions (2 stories are global), 20 more stories in "Also on Thursday 3 December" (numbered 14–33, each sourced), and a "Date check" box listing 12 events deliberately excluded because they happened on other days — including the Lebanon war-crimes report (1 December) and the Sri Lanka flood toll of 355 (December 2025).
+Plus a "Thursday in numbers" strip, a world map with the 13 stories pinned across 10 regions (2 stories are global), 22 more stories in "Also on Thursday 3 December" (numbered 14–35, each sourced), and a "Date check" box listing 12 events deliberately excluded because they happened on other days — including the Lebanon war-crimes report (1 December) and the Sri Lanka flood toll of 355 (December 2025).
 
-The date is the masthead headline itself — "Thursday 3 December 2026" in large serif type — and is repeated in the footer, so the picture stands on its own as the record of that day. Every story is sourced (BBC, Reuters, AP, Copernicus, NASA, UN, Vatican) and badged CONFIRMED, REPORTED or OFFICIAL; 33 stories in total (13 drawn scenes + 20 in brief).
+The date is the masthead headline itself — "Thursday 3 December 2026" in large serif type — and is repeated in the footer, so the picture stands on its own as the record of that day. Every story is sourced (BBC, Reuters, AP, Copernicus, NASA, UN, Vatican) and badged CONFIRMED, REPORTED or OFFICIAL; 35 stories in total (13 drawn scenes + 22 in brief). Every drawn scene carries a one-line "WHY IT MATTERS" note.
 
 ## How it was made
 
